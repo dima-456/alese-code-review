@@ -7,6 +7,10 @@ h1 {
     font-size: 2.5rem;
 }
 
+h1,h2,h3,h4,h5 {
+    font-family: 'Times New Roman';
+}
+
 section {
    width: 100%;
 }
@@ -38,3 +42,37 @@ ul {
 ul li {
     margin-bottom: 1rem;
 }
+
+ul li.bold {
+    font-weight: bold;
+}
+
+ul li.italic {
+    font-style: italic;
+}
+
+ul li:nth-child(3){
+    border: 2px solid blue;
+}
+ul li:nth-child(4){
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+}
+    
+div.bg-color {
+    background-color: lightblue;
+}
+div.bg-color.padding {
+    padding: 2em;
+}
+div.bg-color.margin {
+    margin: 2em;
+    padding: 2em;
+}
+img.inline {
+    width: 100%;
+    filter: brightness(110%);
+}
+
+
